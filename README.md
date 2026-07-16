@@ -2,7 +2,7 @@
 
 Professional macro templates, trigger configuration guides, and productivity resources for Macro Recorder users who want to automate repetitive tasks efficiently.
 
-![Preview](https://ibb.co/YFqf3PHs)
+![Preview](https://i.ibb.co/G4bC0nzS/image.png)
 
 ## Download
 
